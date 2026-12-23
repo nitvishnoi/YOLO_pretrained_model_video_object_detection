@@ -7,7 +7,6 @@ date-released: 2025-10-25
 authors:
   - family-names: Vishnoi
     given-names: Nitin
-    affiliation: ""
     orcid: "https://orcid.org/0009-0000-5871-9307"
 repository-code: "https://github.com/nitvishnoi/YOLO_pretrained_model_video_object_detection"
 keywords:
@@ -16,5 +15,3 @@ keywords:
   - Autonomous Driving
 license: MIT
 abstract: "This repository contains the source code and datasets for [YOLO_pretrained_model_video_object_detection]."
-
-**Full Changelog**: https://github.com/nitvishnoi/YOLO_pretrained_model_video_object_detection/commits/YOLO_pretrained_model_video_object_detection
